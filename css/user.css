@@ -1,0 +1,291 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", "Inter", sans-serif;
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 840px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px 22px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.container > h1 {
+    text-align: center;
+    margin: 6px 0 4px;
+    font-size: 28px;
+}
+
+.container > p {
+    text-align: center;
+    margin: 0 0 12px;
+    font-style: italic;
+    color: #555;
+}
+
+.blueLine {
+    height: 3px;
+    background-color: rgb(99, 99, 245);
+    border-radius: 2px;
+    margin: 12px 0;
+}
+
+.roundPad {
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 10px 0;
+}
+
+.user-info {
+    background: #eef2ff;
+}
+
+.security-settings {
+    background: #fff0f0;
+}
+
+.notifications {
+    background: #f1fffb;
+}
+
+.user-info h2,
+.security-settings h2,
+.notifications h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.user-info form,
+.security-settings form,
+.notifications form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.notifications form {
+    align-items: flex-start;
+}
+
+.notifications form > label[for="notificationFrequency"] {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.notifications form > select#notificationFrequency {
+    align-self: center;
+}
+
+.radio-options {
+    flex: 1 1 300px;
+    min-width: 160px;
+    display: flex;
+    gap: 18px 24px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.radio-options label {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 13px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.radio-options label input[type="radio"] {
+    margin: 0;
+    transform: translateY(-1px);
+}
+
+
+.user-info form > label,
+.security-settings form > label,
+.notifications form > label {
+    flex: 0 0 230px;
+    max-width: 230px;
+    min-width: 120px;
+    margin: 0;
+    font-size: 13px;
+    color: #333;
+}
+
+.user-info form > input,
+.security-settings form > input,
+.notifications form > select,
+.notifications form > input {
+    flex: 1 1 300px;
+    min-width: 160px;
+    margin: 0;
+}
+
+.security-settings form > input[type="checkbox"] {
+    flex: none;
+    min-width: auto;
+}
+
+.security-settings form > label[for="2FA"] {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    max-width: none;
+    min-width: auto;
+}
+
+.user-info form ,
+.security-settings form ,
+.notifications form  {
+    flex: 0 0 100%;
+    width: 100%;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+ 
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    border-radius: 6px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    padding: 8px 10px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+}
+
+input[type="number"] {
+    padding: 6px 10px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    height: auto;
+}
+
+.user-info input:focus,
+.user-info select:focus {
+    border-color: #4238a9;
+    box-shadow: 0 0 0 3px rgba(66, 56, 169, 0.12);
+}
+
+.security-settings input:focus {
+    border-color: #a6343a;
+    box-shadow: 0 0 0 3px rgba(166, 52, 58, 0.12);
+}
+
+.notifications input:focus,
+.notifications select:focus {
+    border-color: #337674;
+    box-shadow: 0 0 0 3px rgba(51, 118, 116, 0.12);
+}
+
+.save-button {
+    margin-top: 8px;
+    background: #5B3FFF;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+}
+
+.save-button:hover {
+    background: #4c35d6;
+}
+
+
+
+@media (max-width: 749px) {
+    .user-info form > label,
+    .security-settings form > label,
+    .notifications form > label {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .security-settings form > label[for="2FA"] {
+        white-space: normal;
+    }
+
+    .user-info form > input,
+    .security-settings form > input,
+    .notifications form > select {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .radio-options {
+        flex: 0 0 100%;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .radio-options label {
+        flex: 0 0 100%;
+    }
+
+    .container {
+        padding: 16px;
+    }
+}
+
+@media(max-width: 500px){
+    .security-settings{
+        display: none;
+    }
+
+    .notifications{
+        display: none;
+    }
+
+    .user-info label{
+        display: none;
+    }
+
+    
+    .user-info form > input {
+        width: 100%;
+    }
+
+    .user-info form > input::placeholder {
+        color: #a0a0a0;
+    }
+
+    .user-info form > label{
+        display: none;
+    }
+
+
+}
+
+

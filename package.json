@@ -1,0 +1,25 @@
+{
+    "name": "wt26p19588",
+    "version": "1.0.0",
+    "description": "Backend za kolaborativno uređivanje scenarija",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js",
+        "test": "npx mocha testS3.js",
+        "seed": "node seed-db.js",
+        "reset-db": "node reset-db.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "mysql2": "^3.16.1",
+        "sequelize": "^6.37.7"
+    },
+    "devDependencies": {
+        "chai": "^6.2.2",
+        "fs-extra": "^11.3.3",
+        "jest": "^30.2.0",
+        "mocha": "^11.7.5",
+        "supertest": "^7.2.2"
+    }
+}

@@ -1,0 +1,25 @@
+node_modules/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+.env
+.env.*
+
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+dist/
+build/
+coverage/
+
+# Local test files not to be pushed
+testS4_plain.js
+test-comprehensive.js
+
+

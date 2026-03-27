@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/writing.css">
+    <title>Writing</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-left">
+            <button class="back-button">
+                <img src="../svg/back-arrow.svg" alt="Nazad">
+            </button>
+            <h1>THE LAST STARSHIP (Draft 2)</h1>
+        </div>
+        <div class="center-header">
+            <button>SCENA</button>
+            <button>AKCIJA</button>
+            <button>LIK</button>
+            <button>DIJALOG</button>
+        </div>
+        <button class="save-button">&#10003;SPASI</button>
+    </header>
+
+    <div class="editor-toolbar">
+        <div class="toolbar-section">
+            <span class="toolbar-label">Analiza:</span>
+            <button id="btnBrojRijeci" class="toolbar-btn">Broj riječi</button>
+            <button id="btnUloge" class="toolbar-btn">Uloge</button>
+            <button id="btnPogresnaUloga" class="toolbar-btn">Pogrešna uloga</button>
+            <button id="btnBrojLinija" class="toolbar-btn">Broj linija</button>
+            <button id="btnScenarijUloge" class="toolbar-btn">Scenarij uloge</button>
+            <button id="btnGrupisiUloge" class="toolbar-btn">Grupiši uloge</button>
+        </div>
+        <div class="toolbar-section">
+            <span class="toolbar-label">Formatiranje:</span>
+            <button id="btnBold" class="toolbar-btn format-btn"><b>B</b></button>
+            <button id="btnItalic" class="toolbar-btn format-btn"><i>I</i></button>
+            <button id="btnUnderline" class="toolbar-btn format-btn"><u>U</u></button>
+        </div>
+    </div>
+
+    <div id="poruke"></div>
+
+    <div class="backend-controls">
+        <div class="control-group">
+            <label for="scenarioIdInput">Scenario ID:</label>
+            <input type="number" id="scenarioIdInput" value="1" min="1">
+            <label for="userIdInput">User ID:</label>
+            <input type="number" id="userIdInput" value="1" min="1">
+        </div>
+        <div class="control-group">
+            <button id="btnNoviScenarij" class="toolbar-btn">Novi scenarij</button>
+            <button id="btnUcitajScenarij" class="toolbar-btn">Učitaj scenarij</button>
+            <button id="btnSpasiLiniju" class="toolbar-btn">Spasi liniju</button>
+            <button id="btnDeltaPromjene" class="toolbar-btn">Promjene (deltas)</button>
+        </div>
+        <div class="control-group">
+            <label for="lineIdInput">Linija ID:</label>
+            <input type="number" id="lineIdInput" value="1" min="1">
+            <button id="btnZakljucajLiniju" class="toolbar-btn">Zaključaj liniju</button>
+        </div>
+        <div class="control-group">
+            <label for="newLineTextInput">Nova linija (poslije ID):</label>
+            <input type="text" id="newLineTextInput" placeholder="Unesite tekst nove linije">
+            <button id="btnDodajLiniju" class="toolbar-btn">Dodaj liniju</button>
+        </div>
+        <div class="control-group">
+            <label for="charNameInput">Ime lika:</label>
+            <input type="text" id="charNameInput" placeholder="ALICE">
+            <label for="newCharNameInput">Novo ime:</label>
+            <input type="text" id="newCharNameInput" placeholder="ALICIA">
+            <button id="btnZakljucajLik" class="toolbar-btn">Zaključaj lik</button>
+            <button id="btnPromijeniLik" class="toolbar-btn">Promijeni lik</button>
+        </div>
+        <div class="control-group">
+            <button id="btnKreirajCheckpoint" class="toolbar-btn">Kreiraj Checkpoint</button>
+            <button id="btnPrikaziCheckpointe" class="toolbar-btn">Prikaži Checkpointe</button>
+            <input type="number" id="checkpointIdInput" placeholder="CP ID">
+            <button id="btnVratiCheckpoint" class="toolbar-btn">Vrati na Checkpoint</button>
+            <button id="btnVratiPosljednji" class="toolbar-btn">Vrati na Posljednji</button>
+        </div>
+    </div>
+
+    <main class="main-container">
+        <aside class="sidebar-left">
+            <h2>Scene (3)</h2>
+            <ol>
+                <li class="active">
+                    <div class="scene-title">INT. STARSHIP BRIDGE - NIGHT</div>
+                    <div class="scene-length">(5/8)</div>
+                </li>
+                <li>
+                    <div class="scene-title">EXT. LUNAR SURFACE - DAY</div>
+                    <div class="scene-length">(3/8)</div>
+                </li>
+                <li>
+                    <div class="scene-title">INT. ENGINE ROOM - NIGHT</div>
+                    <div class="scene-length">(2/8)</div>
+                </li>
+            </ol>
+        </aside>
+        <section class="editor-right">
+            <!-- Dodan ID ovdje radi lakseg dolaska do elementa -->
+            <div class="scene-editor" id="divEditor" contenteditable="true">
+                <div class="scene-heading">EXT. LUNAR SURFACE - DAY</div>
+                <p> The vast, grey SILENCE of the moon. Dust motes hang impossibly still in the weak light. CAPTAIN KIRA
+                    (40s, sharp, tired) walks toward a ruined DOME, her footsteps crunching. She kneels beside the
+                    entrance, examining the seal. It's been forced open from the inside.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/PoziviAjax.js"></script>
+    <script src="../js/EditorTeksta.js"></script>
+    <script src="../js/editor.js"></script>
+</body>
+
+</html>
